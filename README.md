@@ -44,6 +44,6 @@
 
 <br clear="both">
 
-<img data-importer="snake" src="/img/snake.yml" alt="Snake animation" />
+<img data-importer="snake" src="https://raw.githubusercontent.com/h4nzy10/h4nzy10/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 
 ###
